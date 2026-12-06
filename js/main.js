@@ -139,6 +139,31 @@
     if (e.key === 'Tab') { e.preventDefault(); lbFechar.focus(); }
   });
 
+  /* ---------- Vídeos do YouTube: só carregam quando a pessoa toca ---------- */
+  var ytAtivo = null;
+  function pararAtivo() {
+    if (!ytAtivo) return;
+    // Volta o vídeo anterior para a capa, assim só um som toca por vez.
+    ytAtivo.el.innerHTML = '';
+    ytAtivo.el.appendChild(ytAtivo.botao);
+    ytAtivo = null;
+  }
+  document.querySelectorAll('.yt').forEach(function (el) {
+    var botao = el.querySelector('.yt__play');
+    botao.addEventListener('click', function () {
+      pararAtivo();
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(el.dataset.id) +
+        '?autoplay=1&rel=0&playsinline=1';
+      iframe.title = el.dataset.titulo || 'Vídeo do YouTube';
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      iframe.setAttribute('allowfullscreen', '');
+      el.innerHTML = '';
+      el.appendChild(iframe);
+      ytAtivo = { el: el, botao: botao };
+    });
+  });
+
   /* ---------- Quiz ---------- */
   var perguntas = [
     { p: 'Em que ano a roda de capoeira foi reconhecida pela UNESCO como Patrimônio Cultural Imaterial da Humanidade?',

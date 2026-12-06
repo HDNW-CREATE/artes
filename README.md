@@ -39,7 +39,11 @@ git add -A && git commit -m "Fotos locais" && git push
 
 O script baixa cada foto com um nome claro (ex.: `img/berimbau.jpg`) e troca os links do `index.html` pelos caminhos locais.
 
-Não encontramos fotos com licença livre e autoria confirmada de Mestre Bimba, Mestre Pastinha e de uma roda de maculelê. Por isso o site usa **ilustrações simbólicas**, marcadas como ilustração, em vez de fotos de outras pessoas.
+As imagens reais de Mestre Bimba e Mestre Pastinha aparecem em vídeos de arquivo do YouTube, e o maculelê tem uma ilustração marcada como tal.
+
+## Sons
+
+Cada ritmo (Capoeira, Ijexá e Maculelê) e cada instrumento (berimbau, atabaque, pandeiro, agogô, caxixi e agbê) tem uma gravação real, incorporada do YouTube com o título e o canal indicados abaixo do vídeo. O vídeo só carrega quando a pessoa toca nele, e só um toca por vez.
 
 ## Recursos
 
@@ -49,6 +53,7 @@ Não encontramos fotos com licença livre e autoria confirmada de Mestre Bimba, 
 - Comparação em 3 colunas (abas no celular)
 - Fotos ampliáveis com legenda e crédito (fecha com Esc ou clique fora)
 - Quiz de 5 perguntas com pontuação
+- Sons reais de cada ritmo e de cada instrumento
 
 ## Referências
 

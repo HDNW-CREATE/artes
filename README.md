@@ -39,7 +39,7 @@ git add -A && git commit -m "Fotos locais" && git push
 
 O script baixa cada foto com um nome claro (ex.: `img/berimbau.jpg`) e troca os links do `index.html` pelos caminhos locais.
 
-As imagens reais de Mestre Bimba e Mestre Pastinha aparecem em vídeos de arquivo do YouTube, e o maculelê tem uma ilustração marcada como tal.
+As imagens reais de Mestre Bimba, de Mestre Pastinha e do maculelê aparecem em vídeos do YouTube.
 
 ## Sons
 
